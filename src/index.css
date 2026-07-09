@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Source Serif 4", serif;
+}
+
+@layer components {
+  main {
+    @apply min-h-dvh flex flex-col overflow-hidden font-serif
+  }
+
+  nav {
+    @apply flex justify-between items-center
+  }
+
+  button {
+    @apply cursor-pointer
+  }
+  
+  .nav-container {
+    @apply px-20 py-3
+  }
+
+  .nav-icon-container {
+    @apply flex items-center justify-center bg-white/35 w-8 h-8 rounded-full
+  }
+
+  .nav-icon {
+    @apply text-white text-[20px]
+  }
+
+  .content-container {
+    @apply  px-30 
+  }
+
+  .title { 
+    @apply flex flex-col gap-4 w-[580px] text-white
+  }
+
+  .content-container h1 {
+    @apply max-w-96 text-[48px] uppercase font-semibold leading-tight
+  }
+
+  .content-container p {
+    @apply max-w-[480px] text-[16px] font-light
+  }
+
+  .content-container .order {
+    @apply flex items-center gap-2 bg-white text-black text-xs sm:text-sm md:text-base py-1 px-3 border border-white rounded-full
+  }
+}
