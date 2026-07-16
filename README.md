@@ -1,16 +1,61 @@
-# React + Vite
+# Shugar
+This project uses GSAP (GreenSock Animation Platform) to create an interactive and engaging product showcase experience.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**live link:** 
 
-Currently, two official plugins are available:
+## Animation Stack
+- GSAP
+- @gsap/react
+- SplitText Plugin
+- React
+- Tailwind CSS
+## Features 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Hero Can Animation
+- The selected beverage can slides into view whenever the flavor changes.
+- Smooth easing is applied to create a premium product reveal.
 
-## React Compiler
+### Floating Fruit Decorations
+- Fruit decorations gently float up and down in a continuous loop.
+- Floating motion creates depth and brings the hero section to life.
+- Each fruit maintains its position relative to the can for a consistent visual composition.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Text Reveal Animations
+- Product titles are animated using GSAP SplitText for word-by-word reveals.
+- Product descriptions fade and slide into view after the title animation completes.
 
-## Expanding the ESLint configuration
+### Interactive Flavor Selection
+- Users can switch between available flavors using the flavor inventory cards.
+Selecting a flavor updates:
+- Product image
+- Decorative fruit assets
+- Product title
+- Product description
+- Background color
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Background Transitions
+- The page background smoothly transitions between flavor-specific colors.
+- Color changes help reinforce each flavor's visual identity.
+
+### Rating Animation
+- Product rating stars animate into view when a new flavor is selected.
+- Subtle scaling and fade effects improve visual feedback.
+
+### Responsive Experience
+- Animations are optimized for desktop, tablet, and mobile devices.
+- Decorative assets automatically reposition and resize across screen sizes.
+
+## Installation
+
+git clone https://github.com/BuzzAlvin/shugar
+cd shugar
+npm install
+npm run dev 
+
+## Learning Goals
+
+Built as a frontend animation-focused project to practice advanced GSAP timelines, React state management, responsive design, and interactive product presentation techniques.
+
+### Acknowledgements
+
+Design inspired by a Figma concept used for learning and animation practice.
