@@ -1,7 +1,7 @@
 # Shugar
 This project uses GSAP (GreenSock Animation Platform) to create an interactive and engaging product showcase experience.
 
-**live link:** 
+**live link:** http://shugarr.pages.dev/
 
 ## Animation Stack
 - GSAP
