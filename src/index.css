@@ -12,7 +12,7 @@
   }
 
   nav {
-    @apply flex justify-between items-center
+    @apply flex justify-between items-center px-2
   }
 
   button {
@@ -20,7 +20,7 @@
   }
   
   .nav-container {
-    @apply px-20 py-3
+    @apply md:px-6 lg:px-20 w-full
   }
 
   .nav-icon-container {
@@ -32,22 +32,26 @@
   }
 
   .content-container {
-    @apply  px-30 
+    @apply px-4 sm:px-6 md:px-10 lg:px-20 
   }
 
   .title { 
     @apply flex flex-col gap-4 w-[580px] text-white
   }
 
+  .content-container .title-container {
+    @apply flex flex-col items-center  lg:max-w-[480px] md:max-w-[400px] max-w-[420px] 
+  }
+
   .content-container h1 {
-    @apply max-w-96 text-[48px] uppercase font-semibold leading-tight
+    @apply min-w-[200px] lg:max-w-96 text-[20px] md:text-[38px] lg:text-[48px] uppercase font-semibold leading-tight 
   }
 
   .content-container p {
-    @apply max-w-[480px] text-[16px] font-light
+    @apply text-[16px] font-light sm:text-base/relaxed md:text-lg/relaxed
   }
 
   .content-container .order {
-    @apply flex items-center gap-2 bg-white text-black text-xs sm:text-sm md:text-base py-1 px-3 border border-white rounded-full
+    @apply flex items-center justify-between gap-2 bg-white text-black text-xs sm:text-sm md:text-base py-1 sm:px-3 px-8 border border-white rounded-full
   }
 }

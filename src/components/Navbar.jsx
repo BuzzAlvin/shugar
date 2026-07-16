@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { LuSearch, LuHeart, LuShoppingCart } from "react-icons/lu";
+import {FaBars} from "react-icons/fa"
 
 const Navbar = () => {
     const [active, setActive] = useState("product");
@@ -30,14 +31,15 @@ const Navbar = () => {
   ]
   return (
     <nav className="">
-      <img src="/images/logo.png" alt="logo image" className="w-50" />
+      <img src="/images/logo.png" alt="logo image" className="w-30 sm:w-45 md:w-50" />
 
-      <div className="flex justify-between bg-white/35 w-76 py-1 px-1 rounded-full">
+    {/* Navigation for tablet and desktop */}
+      <div className=" justify-between bg-white/35 w-76 py-1 px-1 rounded-full hidden md:flex">
         {navLink.map((link) => (
           <button
             key={link.id}
             href="#"
-            className={`py-2 px-2 rounded-full capitalize text-xs md:text-sm cursor-pointer ${active === link.name ? "bg-white text-red-600" : "text-white"}`}
+            className={`py-2 px-2 rounded-full capitalize text-xs md:text-sm cursor-pointer ${active === link.name ? "bg-white" : "text-white"}`}
             onClick={() => setActive(link.name)}
           >
             {link.name}
@@ -45,10 +47,16 @@ const Navbar = () => {
         ))}
       </div>
 
-      <div className="flex gap-2">
+        {/* Navigation for tablet and desktop */}
+      <div className="gap-2 hidden md:flex">
         {navIcons.map((icon, index) => (
             <button key={index} className="nav-icon-container">{icon.Icon}</button>
         ))}
+      </div>
+
+      {/* Navigation for mobile */}
+      <div className="mr-2 text-white text-[18px] sm:text-[23px] block md:hidden cursor-pointer">
+        <FaBars />
       </div>
     </nav>
   );
