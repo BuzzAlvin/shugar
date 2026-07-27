@@ -41,7 +41,7 @@ const Title = ({ drinks, selectFlavor, setSelectFlavor }) => {
   }, [selectFlavor]);
 
   return (
-    <div className="title flex items-center flex-col w-full mx-auto lg:items-start lg:w-1/2 mt-5">
+    <div className="title flex items-center flex-col w-full mx-auto lg:items-start w-full lg:w-1/2 mt-5">
       <div className="star">
         <Star selectFlavor={selectFlavor} />
       </div>
@@ -62,7 +62,7 @@ const Title = ({ drinks, selectFlavor, setSelectFlavor }) => {
           See all Flavours
         </button>
       </div>
-      <div className="mt-10 flex sm:gap-2.5 md:gap-4 lg:gap-6">
+      <div className="mt-6 sm:mt-8 lg:mt-10 flex sm:gap-2.5 md:gap-4 lg:gap-6">
         {drinks.map((flavor) => (
           <Inventory
             key={flavor.id}

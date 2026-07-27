@@ -65,7 +65,7 @@ const Can = ({ selectFlavor }) => {
       );
   }, [selectFlavor]);
   return (
-    <div className="relative flex justify-center w-1/2">
+    <div className="relative flex justify-center w-full lg:w-1/2">
       <div className="absolute left-1/2 top-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/30 blur-3xl z-0 glow" />
       <div
         className="relative w-40 sm:w-[200px] sm:h-[350px] md:w-[320px] md:h-[520px]"

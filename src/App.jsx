@@ -16,8 +16,8 @@ const App = () => {
       <div className="nav-container">
         <Navbar />
       </div>
-      <section className="content-container flex-1 mt-12 sm:mt-4 ">
-        <div className="relative flex lg:flex-row flex-col-reverse items-center h-full gap-2">
+      <section className="content-container mt-6 sm:mt-4 ">
+        <div className="relative flex lg:flex-row flex-col-reverse items-center gap-2">
           <Title
             drinks={drinks}
             selectFlavor={selectFlavor}
